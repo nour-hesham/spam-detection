@@ -1,0 +1,16 @@
+/training_materials/
+/models/
+/runs/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+.aws/
+.streamlit/secrets.toml
