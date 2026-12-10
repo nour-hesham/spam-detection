@@ -4,8 +4,8 @@ Classify message text as spam or non-spam with two fine-tuned XLM-RoBERTa models
 
 ## What is included
 
-- [Base model notebook](train_xlm_roberta_base_spam.ipynb): the main workflow, with two training epochs and saved test results.
-- [Large model notebook](train_xlm_roberta_large_spam.ipynb): a separate one-epoch experiment. It includes saved test results; model export failed because storage was full.
+- [Base model notebook](notebooks/train_xlm_roberta_base_spam.ipynb): the main workflow, with two training epochs and saved test results.
+- [Large model notebook](notebooks/train_xlm_roberta_large_spam.ipynb): a separate one-epoch experiment. It includes saved test results; model export failed because storage was full.
 - Class distributions, message-length plots, accuracy, weighted F1, and classification reports.
 - Model saving and reloading code, with a separate output folder for each run.
 
@@ -39,4 +39,4 @@ py -3.12 -m venv .venv
 
 The dependency file follows the recorded base environment. Choose a compatible PyTorch CUDA build for your GPU if needed. These setup instructions have not been verified in a fresh environment.
 
-Open the base notebook first and run cells in order from the project folder. The final cells demonstrate text prediction and model reload. Outputs go to `runs/xlm_roberta_base_spam/<run_id>/` or `runs/xlm_roberta_large_spam/<run_id>/`, with `checkpoints/` and `model/` subfolders. Each run uses a new ID to protect earlier outputs.
+Open the base notebook in `notebooks/` first and run cells in order. The kernel may start in the project root or `notebooks/`; outputs are always saved under the project root. The final cells demonstrate text prediction and model reload. Outputs go to `runs/xlm_roberta_base_spam/<run_id>/` or `runs/xlm_roberta_large_spam/<run_id>/`, with `checkpoints/` and `model/` subfolders. Each run uses a new ID to protect earlier outputs.
